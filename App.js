@@ -22,6 +22,9 @@ import AdminManagePDF from './components/admin/AdminManagePDF';
 import ManageAnnouncement from './components/admin/ManageAnnouncement';
 import AdminUserCreation from './components/admin/AdminUserCreation';
 import AdminManagement from './components/admin/AdminManagement';
+import UserReport from './components/admin/Report';
+import HolidayList from './components/admin/HolidayList';
+
 
 const App = () => {
   return (
@@ -56,6 +59,8 @@ const App = () => {
         <Route path="/notifications" element={<UserNotifications />} />
         <Route path="/admins" element={<AdminUserCreation />} />
         <Route path="/dash" element={<AdminManagement />} />
+        <Route path="/report" element={<UserReport/>} />
+        <Route path="/holiday" element={<HolidayList/>} />
       </Routes>
     </Router>
   );
